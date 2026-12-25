@@ -1,0 +1,34 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "1043bfc77febe75fafec0c4309faccf1",
+        "API_TYPE": "stageMode"
+      }
+    ],
+    "BUILD_MODE": "debug",
+    "USE_NORMALIZED_OHMURL": true
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "1043bfc77febe75fafec0c4309faccf1": {
+        "PreCheckSyscap": 641800,
+        "PreviewProcessResource": 4329400,
+        "PreviewCompileResource": 270444000,
+        "PreviewHookCompileResource": 851300,
+        "CopyPreviewProfile": 12506200,
+        "ReplacePreviewerPage": 1258000,
+        "buildPreviewerResource": 470200,
+        "PreviewUpdateAssets": 6189900,
+        "PreviewArkTS": 16197769400,
+        "PreviewBuild": 309600
+      }
+    },
+    "TOTAL_TIME": 16902030600,
+    "BUILD_ID": "202612250823290670"
+  }
+}
